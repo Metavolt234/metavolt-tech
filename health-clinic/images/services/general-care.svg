@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">General medical care</title>
+  <desc id="desc">A clinician reviews a patient's health beside a medical chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0f5ef"/><stop offset="1" stop-color="#dcebe1"/></linearGradient>
+    <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce9e2"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="515" cy="82" r="115" fill="#c8dfd1" opacity=".62"/>
+  <circle cx="91" cy="338" r="118" fill="#d2e6d9"/>
+  <rect x="389" y="71" width="172" height="227" rx="18" fill="#fff" opacity=".91"/>
+  <rect x="419" y="105" width="112" height="74" rx="12" fill="#eaf3ed"/>
+  <path d="M470 121v42m-21-21h42" stroke="#38816a" stroke-width="12" stroke-linecap="round"/>
+  <rect x="418" y="199" width="112" height="10" rx="5" fill="#bfd5c8"/>
+  <rect x="418" y="222" width="83" height="9" rx="4" fill="#d9e7df"/>
+  <rect x="418" y="245" width="98" height="9" rx="4" fill="#d9e7df"/>
+  <ellipse cx="273" cy="365" rx="150" ry="20" fill="#b9d1c3"/>
+  <path d="M166 353c7-81 26-130 79-130s76 45 83 130Z" fill="url(#coat)"/>
+  <path d="M230 237h35l27 34-36 37-41-37Z" fill="#2f785f"/>
+  <path d="m225 264 31 39-41 47h-48c6-53 20-84 58-86Zm45 0-13 39 42 47h48c-7-55-23-85-59-86Z" fill="#fff"/>
+  <circle cx="247" cy="175" r="48" fill="#b87658"/>
+  <path d="M201 175c-8-50 13-72 49-72 37 0 55 27 44 66-13-3-26-16-33-29-11 20-33 31-60 35Z" fill="#263e38"/>
+  <path d="M231 218v28l18 13 19-13v-28Z" fill="#a8674d"/>
+  <path d="M249 303c0 25 36 25 36 0v-12" fill="none" stroke="#498875" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="285" cy="289" r="7" fill="#8bc4b2"/>
+  <path d="m222 270 27 34m28-35-28 35" stroke="#c5d9cd" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="121" cy="117" r="34" fill="#fff" opacity=".78"/>
+  <path d="M105 117h32m-16-16v32" stroke="#39816a" stroke-width="7" stroke-linecap="round"/>
+</svg>

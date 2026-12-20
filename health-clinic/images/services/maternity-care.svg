@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Antenatal and postnatal care</title>
+  <desc id="desc">A mother holds her baby, with a heart symbol representing family care.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7f1e8"/><stop offset="1" stop-color="#e4eee6"/></linearGradient>
+    <linearGradient id="dress" x2="0" y2="1"><stop stop-color="#679c80"/><stop offset="1" stop-color="#34745d"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="504" cy="81" r="112" fill="#d7e9ed" opacity=".68"/>
+  <circle cx="97" cy="332" r="120" fill="#cfe2d4"/>
+  <path d="M82 337c23-21 50-31 80-31 37 0 62 13 85 38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".72"/>
+  <rect x="399" y="78" width="153" height="180" rx="20" fill="#fff" opacity=".87"/>
+  <path d="M475 136c-17-24-51-7-42 17 7 19 42 41 42 41s35-22 42-41c9-24-25-41-42-17Z" fill="#a9d2c4"/>
+  <path d="M427 222h96" stroke="#d7e5dc" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="289" cy="371" rx="151" ry="18" fill="#bfd6c8"/>
+  <path d="M169 355c8-88 30-130 90-130s85 50 91 130Z" fill="url(#dress)"/>
+  <circle cx="263" cy="168" r="50" fill="#8a5847"/>
+  <path d="M212 167c-5-49 14-73 52-73 37 0 55 28 45 66-14-2-29-15-37-29-12 20-34 31-60 36Z" fill="#292f2a"/>
+  <path d="M246 211v25l20 16 21-16v-26Z" fill="#815040"/>
+  <path d="M194 273c21-19 48-27 79-27 22 0 41 7 57 21l17 89H177Z" fill="url(#dress)"/>
+  <path d="M245 276c4 31 23 52 51 51 25 0 38-18 40-40 20 4 35 20 42 41l-19 23h-95l-47-39Z" fill="#d49a73"/>
+  <circle cx="320" cy="316" r="30" fill="#f1c79f"/>
+  <path d="M292 312c1-27 13-39 31-39 17 0 30 14 29 37-17-1-29-9-36-19-5 10-13 17-24 21Z" fill="#704b43"/>
+  <path d="M302 343c10 9 23 12 37 8l17 24h-67Z" fill="#f8faf5"/>
+  <circle cx="118" cy="113" r="30" fill="#fff" opacity=".84"/>
+  <path d="M118 131s-18-11-18-22c0-10 14-14 18-3 5-11 19-7 19 3 0 11-19 22-19 22Z" fill="#dd9c7d"/>
+</svg>

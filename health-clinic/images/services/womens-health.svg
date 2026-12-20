@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Women's health services</title>
+  <desc id="desc">A patient and clinician have a calm conversation in a clinic setting.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3edf0"/><stop offset="1" stop-color="#e3eee8"/></linearGradient>
+    <linearGradient id="scrubs" x2="0" y2="1"><stop stop-color="#6e9e84"/><stop offset="1" stop-color="#3a735d"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="523" cy="73" r="115" fill="#d9e9ed" opacity=".7"/>
+  <circle cx="90" cy="347" r="120" fill="#d4e8d9"/>
+  <rect x="434" y="99" width="135" height="164" rx="18" fill="#fff" opacity=".88"/>
+  <path d="M501 128c-21-23-49-2-38 19 8 15 38 34 38 34s30-19 38-34c11-21-17-42-38-19Z" fill="#8bc4b2"/>
+  <path d="M466 207h72m-58 21h44" stroke="#d7e4dc" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="294" cy="369" rx="171" ry="17" fill="#bdd5c7"/>
+  <path d="M145 354c7-60 27-98 71-98 41 0 64 36 68 98Z" fill="#d4a080"/>
+  <circle cx="218" cy="205" r="39" fill="#9b654d"/>
+  <path d="M179 205c-4-42 15-63 41-63 28 0 42 23 35 53-16-2-28-14-35-26-8 18-22 29-41 36Z" fill="#332f2b"/>
+  <path d="M324 354c8-73 28-112 72-112 46 0 69 43 74 112Z" fill="url(#scrubs)"/>
+  <circle cx="395" cy="180" r="43" fill="#b67b59"/>
+  <path d="M351 179c-5-45 17-68 46-68 32 0 47 26 38 59-17-2-31-15-39-28-8 19-23 30-45 37Z" fill="#283d36"/>
+  <path d="m385 226 12 24 13-24" fill="#fff"/>
+  <path d="M393 259c0 24 35 24 35 0v-10" fill="none" stroke="#8bc4b2" stroke-width="7" stroke-linecap="round"/>
+  <path d="M285 302h44m-22-22v44" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="121" cy="113" r="29" fill="#fff" opacity=".85"/>
+  <path d="M121 95v36m-18-18h36" stroke="#46836a" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Immunizations</title>
+  <desc id="desc">A vaccine vial and syringe alongside a protective health shield.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef3e8"/><stop offset="1" stop-color="#dcebdc"/></linearGradient>
+    <linearGradient id="vial" x2="0" y2="1"><stop stop-color="#f4fbf7"/><stop offset="1" stop-color="#b9d9c8"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="500" cy="68" r="119" fill="#cbe1c8" opacity=".74"/>
+  <circle cx="88" cy="345" r="120" fill="#dbe9d1"/>
+  <ellipse cx="319" cy="365" rx="187" ry="17" fill="#c1d9c5"/>
+  <path d="M461 92 545 125v67c0 59-37 94-84 119-47-25-84-60-84-119v-67Z" fill="#fff" opacity=".92"/>
+  <path d="M461 117 522 140v50c0 42-24 68-61 90-37-22-61-48-61-90v-50Z" fill="#e1efe4"/>
+  <path d="M461 151v73m-36-36h72" stroke="#3b8067" stroke-width="14" stroke-linecap="round"/>
+  <rect x="191" y="150" width="89" height="154" rx="18" fill="url(#vial)" stroke="#82aa94" stroke-width="4"/>
+  <rect x="208" y="124" width="55" height="31" rx="6" fill="#527e68"/>
+  <path d="M194 225h83v53a16 16 0 0 1-16 16h-51a16 16 0 0 1-16-16Z" fill="#84b89d" opacity=".7"/>
+  <rect x="209" y="186" width="53" height="31" rx="7" fill="#fff" opacity=".8"/>
+  <path d="M234 193v17m-8-8h16" stroke="#3f8268" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(-39 337 227)">
+    <rect x="320" y="135" width="30" height="155" rx="11" fill="#fff" stroke="#7da48f" stroke-width="4"/>
+    <path d="M323 227h24v48a8 8 0 0 1-8 8h-8a8 8 0 0 1-8-8Z" fill="#81b89c"/>
+    <path d="M335 121v-29m-19 5h38m-19 0v38m-20 1h40" fill="none" stroke="#547b69" stroke-width="6" stroke-linecap="round"/>
+    <path d="M335 290v34m-7 0h14" stroke="#547b69" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle cx="128" cy="110" r="28" fill="#fff" opacity=".86"/>
+  <path d="M128 94v32m-16-16h32" stroke="#43886a" stroke-width="6" stroke-linecap="round"/>
+</svg>

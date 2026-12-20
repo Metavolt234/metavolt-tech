@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">STI and STD care</title>
+  <desc id="desc">A protective health symbol and private conversation bubbles represent supportive sexual health care.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9f2ee"/><stop offset="1" stop-color="#dcebe6"/></linearGradient>
+    <linearGradient id="shield" x2="0" y2="1"><stop stop-color="#70a98c"/><stop offset="1" stop-color="#34765d"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="516" cy="74" r="117" fill="#c8e1d4" opacity=".67"/>
+  <circle cx="92" cy="343" r="121" fill="#d1e5d9"/>
+  <ellipse cx="319" cy="369" rx="170" ry="17" fill="#bcd5c7"/>
+  <path d="M301 84 411 125v91c0 76-50 122-110 156-60-34-110-80-110-156v-91Z" fill="#fff" opacity=".9"/>
+  <path d="M301 110 385 141v74c0 56-34 92-84 121-50-29-84-65-84-121v-74Z" fill="url(#shield)"/>
+  <path d="M301 171c-21-27-56-8-47 17 6 19 47 48 47 48s41-29 47-48c9-25-26-44-47-17Z" fill="#fff"/>
+  <path d="M84 114h127a18 18 0 0 1 18 18v48a18 18 0 0 1-18 18h-43l-32 25v-25H84a18 18 0 0 1-18-18v-48a18 18 0 0 1 18-18Z" fill="#fff"/>
+  <circle cx="112" cy="156" r="6" fill="#66a181"/><circle cx="143" cy="156" r="6" fill="#66a181"/><circle cx="174" cy="156" r="6" fill="#66a181"/>
+  <path d="M431 242h120a16 16 0 0 1 16 16v43a16 16 0 0 1-16 16h-43v22l-30-22h-47a16 16 0 0 1-16-16v-43a16 16 0 0 1 16-16Z" fill="#deefeb"/>
+  <path d="M462 280h60" stroke="#4b8f89" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="125" cy="307" r="27" fill="#fff" opacity=".8"/>
+  <path d="M111 307h28m-14-14v28" stroke="#46896d" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F5F3"/>
+      <stop offset="1" stop-color="#D8E9EF"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="260" y1="170" x2="420" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#DDE9ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="18" fill="url(#wall)"/>
+  <circle cx="530" cy="82" r="44" fill="#C5E5DC"/>
+  <rect x="34" y="40" width="172" height="136" rx="10" fill="#C2E5E5"/>
+  <path d="M120 40v136M34 108h172" stroke="#fff" stroke-width="8"/>
+  <rect x="54" y="202" width="200" height="14" rx="7" fill="#94C7BD"/>
+  <rect x="70" y="216" width="12" height="100" rx="6" fill="#6BA99D"/>
+  <rect x="225" y="216" width="12" height="100" rx="6" fill="#6BA99D"/>
+  <path d="M260 400v-92c0-41 34-74 75-74h20c42 0 76 34 76 76v90H260Z" fill="url(#coat)"/>
+  <path d="M308 235c3 27 15 43 37 43 23 0 35-17 38-43l-18-11h-39l-18 11Z" fill="#8C5545"/>
+  <ellipse cx="344" cy="165" rx="48" ry="58" fill="#9B634D"/>
+  <path d="M297 160c-4-48 18-75 56-75 38 0 53 24 48 62-14-12-24-25-30-40-18 20-40 29-74 30v23Z" fill="#302E35"/>
+  <path d="M314 164h9m43 0h9" stroke="#302E35" stroke-width="5" stroke-linecap="round"/>
+  <path d="M333 190c7 5 15 5 22 0" stroke="#6B3D37" stroke-width="4" stroke-linecap="round"/>
+  <path d="m316 236 28 33 28-33m-28 33v50" stroke="#5E9E9B" stroke-width="5"/>
+  <path d="M369 281c21 0 29 13 29 28v21" stroke="#5E9E9B" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="398" cy="334" r="7" fill="#5E9E9B"/>
+  <path d="M489 400v-58c0-32 26-58 58-58h12c33 0 59 26 59 59v57H489Z" fill="#3E8290"/>
+  <ellipse cx="546" cy="259" rx="35" ry="43" fill="#754C3F"/>
+  <path d="M511 254c-3-31 13-54 39-54 27 0 39 19 34 47-16-3-30-11-40-23-8 12-19 21-33 30Z" fill="#292D34"/>
+  <path d="M291 315h-69a17 17 0 0 0-17 17v11h105" stroke="#74AEB1" stroke-width="10" stroke-linecap="round"/>
+  <rect x="28" y="354" width="584" height="16" rx="8" fill="#B5D3D3" opacity=".8"/>
+</svg>

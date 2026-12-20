@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ultrasound scans</title>
+  <desc id="desc">An ultrasound monitor displays a gentle, abstract scan image in a clinic.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f1f0"/><stop offset="1" stop-color="#dbe9e6"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#324b49"/><stop offset="1" stop-color="#182f30"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="520" cy="73" r="116" fill="#c4ddda" opacity=".7"/>
+  <circle cx="96" cy="344" r="122" fill="#d2e5df"/>
+  <ellipse cx="325" cy="371" rx="180" ry="17" fill="#b7d2ca"/>
+  <rect x="131" y="78" width="360" height="226" rx="22" fill="#fff" stroke="#a9c8bd" stroke-width="6"/>
+  <rect x="151" y="98" width="320" height="186" rx="12" fill="url(#screen)"/>
+  <path d="M176 122h56m-56 13h35m222-13h-39" stroke="#789890" stroke-width="5" stroke-linecap="round"/>
+  <path d="M308 145c-33 7-61 34-62 65-1 27 25 47 59 45 33-1 70-22 72-49 2-31-31-69-69-61Z" fill="#aec5be" opacity=".57"/>
+  <path d="M306 165c22-16 43 0 42 17-1 15-14 25-26 35-13 12-10 23 3 29-33 6-57-8-58-29-1-19 17-38 39-52Z" fill="#d7e4df" opacity=".8"/>
+  <circle cx="313" cy="190" r="9" fill="#edf3ee"/>
+  <path d="M310 302v23m-49 17h145l-12-17H274Z" fill="#4a786a"/>
+  <path d="M278 342h115" stroke="#365d52" stroke-width="8" stroke-linecap="round"/>
+  <path d="M522 180c-26 12-42 33-43 60m-13-73c-38 21-60 54-62 92" fill="none" stroke="#78ab97" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <circle cx="112" cy="340" r="26" fill="#fff" opacity=".82"/>
+  <path d="M100 340h24m-12-12v24" stroke="#47866d" stroke-width="5" stroke-linecap="round"/>
+</svg>

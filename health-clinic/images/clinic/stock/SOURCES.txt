@@ -1,0 +1,34 @@
+Stock image sources
+
+Pexels photographs are used under the Pexels License:
+https://www.pexels.com/license/
+
+cervical-screening.jpg
+https://images.pexels.com/photos/5452222/pexels-photo-5452222.jpeg
+
+family-planning.jpg
+https://images.pexels.com/photos/7990621/pexels-photo-7990621.jpeg
+
+general-medical-care.jpg
+"Beautiful African nurse taking care of senior patient in wheelchair"
+Creator: agilemktg1; Public Domain Mark 1.0
+Source: https://www.flickr.com/photos/68716695@N06/29095571713
+
+post-abortion-care.jpg
+"Nurse Madina Hospital Mogadishu, Somalia"
+Creator: The African Union Mission in Somalia; CC0 1.0
+Source: https://www.rawpixel.com/image/3373049/free-photo-image-hijab-nurse-medicine-woman
+
+bedside-nursing.jpg
+"2013_03_04_Burundi_OPD l"
+Creator: AMISOM Public Information; CC0 1.0
+Source: https://www.flickr.com/photos/61765479@N08/8550299135
+
+immunizations.jpg
+"Covid 19 vaccination, nurse injecting" by Rawpixel via Openverse
+CC0 1.0 Public Domain Dedication:
+https://creativecommons.org/publicdomain/zero/1.0/
+Source page: https://www.rawpixel.com/image/6111662/photo-image-public-domain-corona-black
+
+STI/STD service card uses the user-provided
+images/clinic/laboratory-clinic.png photograph.

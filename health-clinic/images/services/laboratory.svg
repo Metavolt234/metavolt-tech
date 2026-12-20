@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Laboratory services</title>
+  <desc id="desc">A microscope, sample tubes and a laboratory results chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f2f1"/><stop offset="1" stop-color="#d9eae4"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#eff8f5"/><stop offset="1" stop-color="#a8d1c0"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="26" fill="url(#bg)"/>
+  <circle cx="512" cy="71" r="116" fill="#c3e1d4" opacity=".65"/>
+  <circle cx="99" cy="346" r="127" fill="#cde3dc"/>
+  <rect x="386" y="71" width="170" height="233" rx="17" fill="#fff" opacity=".9"/>
+  <rect x="410" y="99" width="122" height="76" rx="10" fill="#eaf4ef"/>
+  <path d="M423 153v-20l18 10 17-27 17 21 21-29 20 20" fill="none" stroke="#39836c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="412" y="197" width="112" height="9" rx="5" fill="#d6e5dc"/>
+  <rect x="412" y="219" width="94" height="9" rx="5" fill="#d6e5dc"/>
+  <rect x="412" y="241" width="106" height="9" rx="5" fill="#d6e5dc"/>
+  <ellipse cx="271" cy="368" rx="162" ry="17" fill="#b7d3c7"/>
+  <path d="M161 351h229v12H161z" fill="#3c785f"/>
+  <path d="M210 114c-14 0-25 11-25 25v47h-19v24h83v-24h-19v-47c0-14-9-25-20-25Z" fill="#fff"/>
+  <path d="M194 145h34v42h-34z" fill="#d4e9df"/>
+  <path d="M231 110h57l30 36-21 19-44-31-30 30-17-17 35-37Z" fill="#356d59"/>
+  <path d="m287 154 42 31-16 20-46-30Z" fill="#3f7f67"/>
+  <path d="m315 190 44 3 12 20-15 17-59-4-7-18Z" fill="#fff"/>
+  <path d="M237 211h104l-12 17h-88Z" fill="#294f44"/>
+  <path d="M255 230h20l-7 87h-17Zm46 0h19l22 87h-18Z" fill="#3f745e"/>
+  <path d="M219 321h143v22H219z" rx="8" fill="#fff"/>
+  <path d="M424 301v42m45-42v42m44-42v42" stroke="#7ab69a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M410 338h117" stroke="#4b8c70" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="116" cy="119" r="28" fill="#fff" opacity=".83"/>
+  <path d="M116 101v36m-18-18h36" stroke="#4c9878" stroke-width="6" stroke-linecap="round"/>
+</svg>
