@@ -1,3 +1,30 @@
+document.documentElement.classList.add("has-motion");
+
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const revealCards = Array.from(document.querySelectorAll(
+  ".fact-item, .stat-item, .service-card, .care-panel, .visit-card, .appointment-form, .faq-list details, .contact-action"
+));
+
+revealCards.forEach((card, index) => {
+  card.classList.add("card-reveal");
+  card.style.setProperty("--card-index", String(index % 6));
+});
+
+if (!reducedMotion && "IntersectionObserver" in window) {
+  const cardObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.16, rootMargin: "0px 0px -40px" });
+
+  revealCards.forEach((card) => cardObserver.observe(card));
+} else {
+  revealCards.forEach((card) => card.classList.add("is-visible"));
+}
+
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 const themeToggle = document.querySelector("#theme-toggle");

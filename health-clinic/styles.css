@@ -56,7 +56,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .nav-cta span { padding-left: 5px; }
 .menu-toggle { display: none; }
 
-.services-marquee { position: fixed; z-index: 11; top: 112px; right: 0; left: 0; overflow: hidden; height: 36px; color: var(--white); background: var(--green-700); border-block: 1px solid rgba(255,255,255,.18); }
+.services-marquee { position: fixed; z-index: 11; top: 112px; right: 0; left: 0; overflow: hidden; height: 36px; color: var(--white); background: rgba(40,135,127,.72); border-block: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(7px); }
 .services-marquee-track { display: flex; width: max-content; align-items: center; animation: services-marquee-ltr 34s linear infinite; }
 .services-marquee-group { display: block; padding: 7px 24px 7px 0; font-size: 12px; font-weight: 700; letter-spacing: .15px; line-height: 20px; white-space: nowrap; }
 
@@ -64,6 +64,24 @@ button, a { -webkit-tap-highlight-color: transparent; }
   from { transform: translateX(-50%); }
   to { transform: translateX(0); }
 }
+
+/* Restrained entrance and interaction motion for prominent content cards. */
+.has-motion .card-reveal {
+  opacity: 0;
+  transform: translateY(22px) scale(.985);
+  transition: opacity .65s cubic-bezier(.22,1,.36,1),
+              transform .65s cubic-bezier(.22,1,.36,1),
+              box-shadow .28s ease,
+              border-color .28s ease;
+  transition-delay: calc(var(--card-index, 0) * 70ms);
+}
+
+.has-motion .card-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.has-motion .card-reveal:not(.is-visible) { pointer-events: none; }
 
 .hero { position: relative; overflow: hidden; padding: 77px 0 79px; background: var(--cream); }
 .hero::before { position: absolute; top: 0; right: 0; width: 53%; height: 100%; background: linear-gradient(140deg, rgba(220,237,239,.18), rgba(213,233,229,.62)); content: ""; clip-path: ellipse(77% 85% at 75% 50%); }
@@ -245,7 +263,14 @@ h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -2.2px; }
   .site-header { top: 58px; }
   .services-marquee { top: 125px; height: 36px; }
   .services-marquee-group { font-size: 11px; }
-  .header-inner { min-height: 67px; }
+  .header-inner { min-height: 67px; background: inherit; }
+  .brand,
+  .menu-toggle { position: relative; z-index: 24; }
+  .brand { flex: 0 0 auto; background: var(--white); }
+  html[data-theme="dark"] .brand { background: #0f232e; }
+  .menu-toggle { flex: 0 0 auto; }
+  .header-inner { background: rgba(255,255,255,.96); }
+  html[data-theme="dark"] .header-inner { background: rgba(15,35,46,.97); }
   .brand-mark { width: 38px; height: 38px; }
   .brand-copy strong { font-size: 14px; }
   .menu-toggle { display: flex; width: 39px; height: 39px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 0; background: var(--white); border: 1px solid var(--line); border-radius: 4px; cursor: pointer; }
@@ -253,7 +278,7 @@ h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -2.2px; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
-  .primary-nav { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 8px 18px 15px; background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 12px 18px rgba(18,58,86,.08); }
+  .primary-nav { position: absolute; z-index: 20; top: 100%; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 8px 18px 15px; background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 12px 18px rgba(18,58,86,.08); }
   .primary-nav.is-open { display: flex; flex-direction: column; }
   .primary-nav > a:not(.nav-cta) { padding: 11px 2px; border-bottom: 1px solid #edf1f3; }
   .primary-nav .nav-cta { margin-top: 12px; text-align: center; }
@@ -486,6 +511,13 @@ html[data-theme="dark"] .primary-nav > a:not(.nav-cta) { border-color: #2b424c; 
 .section-heading > p { max-width: 720px; margin: 0; }
 .service-card { overflow: hidden; min-height: 350px; padding: 14px 14px 20px; border-radius: 6px; box-shadow: 0 3px 20px rgba(18,58,86,.055); }
 .service-card:hover { box-shadow: 0 12px 32px rgba(18,58,86,.12); }
+.has-motion .service-card.card-reveal:hover,
+.has-motion .visit-card.card-reveal:hover,
+.has-motion .appointment-form.card-reveal:hover,
+.has-motion .faq-list details.card-reveal:hover {
+  transform: translateY(-5px) scale(1);
+  box-shadow: 0 16px 38px rgba(18,58,86,.14);
+}
 .service-image { height: 164px; border-radius: 4px; }
 .service-number { top: 23px; right: 23px; color: var(--blue); }
 .service-card h3 { margin-top: 16px; font-size: 16px; }
