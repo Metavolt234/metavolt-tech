@@ -718,7 +718,77 @@ html[data-theme="dark"] .primary-nav > a:not(.nav-cta) { border-color: #2b424c; 
   .faq-list details p { font-size: 13px; }
 
   .service-card h3 { font-size: 16px; }
-  .hero-description { font-size: 13px; }
+  .hero-description { font-size: 16px; }
+}
+
+/* Readable minimum type sizes across desktop, tablet and mobile layouts. */
+.topbar { font-size: 13px; }
+.topbar-inner { min-height: 36px; }
+.primary-nav > a:not(.nav-cta),
+.nav-cta,
+.theme-toggle { font-size: 14px; }
+.hero-description,
+.about-copy p,
+.appointment-copy > p,
+.section-heading > p,
+.med-section-heading p,
+.visit-intro,
+.care-panel p,
+.faq-list details p { font-size: 16px; }
+.fact-item strong,
+.fact-item small,
+.service-card p,
+.contact-action strong,
+.contact-action small,
+.footer-nav a,
+.footer-bottom,
+.form-field label,
+.form-field input,
+.form-field select,
+.form-field textarea { font-size: 14px; }
+.fact-item small,
+.service-card p,
+.care-panel p,
+.faq-list details p { line-height: 1.65; }
+
+@media (max-width: 960px) {
+  .topbar-inner,
+  .topbar-contact a,
+  .topbar-inner > p { font-size: 11px; }
+  .primary-nav > a:not(.nav-cta),
+  .nav-cta { font-size: 13px; }
+}
+
+@media (max-width: 760px) {
+  .topbar-inner,
+  .topbar-contact a,
+  .topbar-inner > p { font-size: 12px; }
+  .topbar-inner { min-height: 58px; }
+  .brand-copy strong { font-size: 16px; }
+  .brand-copy small { font-size: 11px; }
+  .primary-nav > a:not(.nav-cta),
+  .nav-cta { font-size: 15px; }
+  .hero-description,
+  .about-copy p,
+  .appointment-copy > p,
+  .section-heading > p,
+  .med-section-heading p,
+  .visit-intro,
+  .care-panel p,
+  .faq-list details p { font-size: 16px; }
+  .fact-item strong { font-size: 15px; }
+  .fact-item small,
+  .service-card p,
+  .contact-action strong,
+  .contact-action small,
+  .footer-nav a,
+  .footer-bottom,
+  .form-field label,
+  .form-field input,
+  .form-field select,
+  .form-field textarea { font-size: 14px; }
+  .faq-list summary { font-size: 15px; }
+  .services-marquee-group { font-size: 13px; }
 }
 
 @media (max-width: 430px) {
