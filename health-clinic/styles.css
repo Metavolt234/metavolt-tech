@@ -57,12 +57,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .menu-toggle { display: none; }
 
 .services-marquee { position: fixed; z-index: 11; top: 112px; right: 0; left: 0; overflow: hidden; height: 36px; color: var(--white); background: rgba(40,135,127,.72); border-block: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(7px); }
-.services-marquee-track { display: flex; width: max-content; align-items: center; animation: services-marquee-right 34s linear infinite; will-change: transform; }
+.services-marquee-track { display: flex; width: max-content; align-items: center; animation: services-marquee-left 34s linear infinite; will-change: transform; }
 .services-marquee-group { display: block; padding: 7px 24px 7px 0; font-size: 12px; font-weight: 700; letter-spacing: .15px; line-height: 20px; white-space: nowrap; }
 
-@keyframes services-marquee-right {
-  from { transform: translateX(-50%); }
-  to { transform: translateX(0); }
+@keyframes services-marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 /* Restrained entrance and interaction motion for prominent content cards. */
