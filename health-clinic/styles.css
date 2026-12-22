@@ -57,12 +57,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .menu-toggle { display: none; }
 
 .services-marquee { position: fixed; z-index: 11; top: 112px; right: 0; left: 0; overflow: hidden; height: 36px; color: var(--white); background: rgba(40,135,127,.72); border-block: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(7px); }
-.services-marquee-track { display: flex; width: max-content; align-items: center; animation: services-marquee-ltr 34s linear infinite; }
+.services-marquee-track { display: flex; width: max-content; align-items: center; animation: services-marquee-ltr 34s linear infinite; will-change: transform; }
 .services-marquee-group { display: block; padding: 7px 24px 7px 0; font-size: 12px; font-weight: 700; letter-spacing: .15px; line-height: 20px; white-space: nowrap; }
 
 @keyframes services-marquee-ltr {
-  from { transform: translateX(-50%); }
-  to { transform: translateX(0); }
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 /* Restrained entrance and interaction motion for prominent content cards. */
@@ -262,6 +262,7 @@ h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -2.2px; }
   .topbar p { max-width: 100%; line-height: 1.35; }
   .site-header { top: 58px; }
   .services-marquee { top: 125px; height: 36px; }
+  .services-marquee-track { animation-duration: 24s; }
   .services-marquee-group { font-size: 11px; }
   .header-inner { min-height: 67px; background: inherit; }
   .brand,
