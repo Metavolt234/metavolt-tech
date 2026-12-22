@@ -61,8 +61,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .services-marquee-group { display: block; padding: 7px 24px 7px 0; font-size: 12px; font-weight: 700; letter-spacing: .15px; line-height: 20px; white-space: nowrap; }
 
 @keyframes services-marquee-ltr {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
 }
 
 /* Restrained entrance and interaction motion for prominent content cards. */
